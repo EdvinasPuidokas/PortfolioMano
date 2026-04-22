@@ -43,15 +43,15 @@ export default function AdminLayout() {
         </div>
       </div>
 
-      {/* MAIN */}
+     
       <div className="flex-1 flex flex-col min-w-0 h-screen">
 
-        {/* TOP BAR */}
+        
         <div className="h-14 min-h-14 bg-[#2b2d31] border-b border-[#1e1f22] flex items-center px-4">
           <span className="text-sm opacity-70">Admin Panel</span>
         </div>
 
-        {/* CONTENT */}
+        
         <div className="flex-1 overflow-y-auto p-6">
           <Outlet />
         </div>

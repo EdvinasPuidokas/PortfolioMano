@@ -1,12 +1,16 @@
 Paleidimas (pirmą kartą)
+
 Projekto atsisiuntimas
-git clone https://github.com/tavo-username/tavo-repo.git
-cd tavo-repo
+
+git clone https://github.com/EdvinasPuidokas/PortfolioMano.git
+cd PortfolioMano
+
 Backend
+
 cd backend
 npm install
 
-Sukurk .env failą:
+Sukurk .env failą backend aplanke:
 
 MONGO_URI=mongodb://localhost:27017/portfolio
 JWT_SECRET=supersecretkey
@@ -19,17 +23,16 @@ npm start
 Backend adresas:
 http://localhost:5000
 
-
 Frontend
-Naujame terminale
 
-cd frontend
+Naujame terminale:
+
+cd admin
 npm install
 npm run dev
 
-Frontend adresas
+Frontend adresas:
 http://localhost:5173
-
 
 Test paskyros
 
@@ -47,4 +50,3 @@ User:
 
 email: user@test.com
 password: 123456
-

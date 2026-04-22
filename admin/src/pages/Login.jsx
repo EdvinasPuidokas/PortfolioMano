@@ -64,7 +64,7 @@ export default function Login() {
 
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#0b1020] flex items-center justify-center px-4 py-8">
-      {/* GALAXY BACKGROUND */}
+      
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(88,101,242,0.28),_transparent_28%),radial-gradient(circle_at_80%_20%,_rgba(168,85,247,0.22),_transparent_24%),radial-gradient(circle_at_20%_80%,_rgba(59,130,246,0.18),_transparent_26%),linear-gradient(180deg,_#0b1020_0%,_#131a2f_55%,_#1a1f38_100%)]" />
         <div className="absolute inset-0 opacity-40 bg-[radial-gradient(#ffffff_0.7px,transparent_0.7px)] [background-size:22px_22px]" />
